@@ -1,0 +1,17 @@
+{
+  "name": "iron-steppe",
+  "version": "1.0.0",
+  "description": "Browser-based 3D WW2 Eastern Front real-time tactics game",
+  "scripts": {
+    "build": "esbuild src/main.js --bundle --minify --format=iife --outfile=game.js",
+    "dev": "esbuild src/main.js --bundle --format=iife --outfile=game.js --servedir=. --watch"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "three": "^0.187.0"
+  },
+  "private": true,
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  }
+}
